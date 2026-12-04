@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
-public class Shake : MonoBehaviour
+public class CameraShake : MonoBehaviour
 {
     public AnimationCurve curve;
     public float duration = 4f;

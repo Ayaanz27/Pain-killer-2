@@ -4,7 +4,7 @@ using System.Collections;
 
 public class PlayerCollision : MonoBehaviour
 {
-    public Shake cameraShake;
+    public CameraShake cameraShake;
 
     private void OnCollisionEnter(Collision collision )
     {

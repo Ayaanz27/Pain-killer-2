@@ -745,8 +745,7 @@ namespace UnityEngine.Rendering.PostProcessing
         {
             get
             {
-                return PlayerSettings.virtualRealitySupported
-                    && PlayerSettings.stereoRenderingPath == UnityEditor.StereoRenderingPath.SinglePass;
+                return false;
             }
         }
 #endif
@@ -782,7 +781,7 @@ namespace UnityEngine.Rendering.PostProcessing
             get
             {
 #if UNITY_EDITOR
-                return UnityEditor.PlayerSettings.virtualRealitySupported;
+                return false;
 #elif UNITY_XBOXONE || UNITY_SWITCH
                 return false;
 #elif UNITY_2017_2_OR_NEWER

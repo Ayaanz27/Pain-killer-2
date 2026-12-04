@@ -15,7 +15,7 @@ public class ScoreManager : MonoBehaviour
         currentScore= 0f;
         isGameOver=false;
         // Load the saved high score when the game starts
-        highScore = PlayerPrefs.GetFloat("HighScore", 0);
+        highScore = 0f;
         UpdateUI();
 
     }
@@ -26,6 +26,13 @@ public class ScoreManager : MonoBehaviour
         {
             // Increment score over time (1 point per second)
             currentScore = currentScore + Time.deltaTime;
+
+            if (currentScore>highScore)
+            {
+                highScore = currentScore;
+            }            
+            
+        
             UpdateUI();
         }
     

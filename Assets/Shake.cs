@@ -5,7 +5,7 @@ public class Shake : MonoBehaviour
 {
     public AnimationCurve curve;
     public float duration = 4f;
-    public bool shake_test = false;
+    public bool trigger_shake = false;
 
     IEnumerator Shaking(){
         Vector3 startPosition = transform.position;
@@ -32,10 +32,10 @@ public class Shake : MonoBehaviour
 
     void Update()
     {
-     if (shake_test == true )
+     if (trigger_shake == true )
         {
             TriggerShake();
-            shake_test = false; 
+            trigger_shake = false; 
         }
     }
 }

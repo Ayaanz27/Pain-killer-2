@@ -71,12 +71,13 @@ namespace UnityEditor.Rendering.PostProcessing
         }
     }
 
-    class DoCreatePostProcessProfile : EndNameEditAction
-    {
-        public override void Action(int instanceId, string pathName, string resourceFile)
-        {
-            var profile = ProfileFactory.CreatePostProcessProfileAtPath(pathName);
-            ProjectWindowUtil.ShowCreatedAsset(profile);
-        }
-    }
+    class DoCreatePostProcessProfile : UnityEditor.ProjectWindowCallback.AssetCreationEndAction
+		{
+    		public override void Action(EntityId instanceId, string pathName, string resourceFile)
+    		{
+        		var profile = ProfileFactory.CreatePostProcessProfileAtPath(pathName);
+        		ProjectWindowUtil.ShowCreatedAsset(profile);
+    		}
+		}
+
 }
